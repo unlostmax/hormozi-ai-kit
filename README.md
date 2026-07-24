@@ -18,7 +18,7 @@ This repository contains the skill and setup tooling only. It does not redistrib
 
 > Analyse this offer using the value equation, then give me three concrete improvements.
 
-The installer copies the skill into `~/.codex/skills/hormozi-framework-coach/` by default. Set `CODEX_SKILLS_DIR` if your agent uses another skill directory.
+The installer copies the skill and the contents of `sources/` into `~/.codex/skills/hormozi-framework-coach/` by default. Set `CODEX_SKILLS_DIR` if your agent uses another skill directory.
 
 ## Adding local sources
 

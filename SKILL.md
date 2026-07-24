@@ -9,7 +9,12 @@ Use this skill to apply concepts associated with Alex Hormozi's `$100M Offers`, 
 
 ## Source handling
 
-If local source files are available, search them before answering. Look in the repository's `sources/` directory or the user's supplied paths. Prefer the most relevant book or transcript rather than loading everything.
+If local source files are available, search them before answering. After installation, the bundled sources are next to this file in:
+
+- `sources/books/` — the three cleaned books
+- `sources/transcripts/` — the video transcripts
+
+Also check the repository's original `sources/` directory or any paths supplied by the user. Prefer the most relevant book or transcript rather than loading everything.
 
 When searching large files, use distinctive terms such as `value equation`, `grand slam offer`, `core four`, `lead getter`, `money model`, `upsell`, `downsell`, `continuity`, `scarcity`, and `urgency`.
 
